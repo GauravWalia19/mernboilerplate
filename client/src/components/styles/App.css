@@ -36,3 +36,29 @@
     transform: rotate(360deg);
   }
 }
+
+.App-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #61dafb;
+  color: #282c34;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.App-button:hover {
+  background-color: #21a1f1;
+}
+
+.App-data {
+  margin-top: 20px;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 600px;
+  word-break: break-word;
+}
